@@ -1,0 +1,195 @@
+body { 
+    margin: 0; 
+    padding: 0;
+    font-family: 'Press Start 2P';
+    text-align: center;
+    overflow: hidden;
+    background: /* Đặt gradient làm background chính */
+        url('flower.jpg') no-repeat center / contain fixed,
+        linear-gradient(to bottom, #ffeaa7, #fab1a0);
+    background-attachment: fixed;
+    background-size: contain;  /* chứa vừa ảnh, không crop */
+    background-repeat: no-repeat;
+    background-position: center;
+    overflow:hidden;
+}
+.square {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    transform: translate(-555%, -30%);
+    object-fit: cover;
+    border: 2px solid #09d8f4;
+    border-radius: 20%;
+    margin-top: 10px;
+    margin-left: 410px;
+    z-index: 99;
+}
+.square img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20%;
+}
+.box1 {
+    width: 100px;
+    height:20px;
+    object-fit: cover;
+    border: 2px solid #09d8f4;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;  /* căn ngang */
+    align-items: center;      /* căn dọc */
+    position: absolute;
+    left: 100px;
+    top: 10px;
+    transform: translate(0%, 0%);
+    z-index: 98;
+}
+.boxlvl {
+    width: 35px;
+    height:20px;
+    object-fit: cover;
+    border: 2px solid #09d8f4;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;  /* căn ngang */
+    align-items: center;      /* căn dọc */
+    position: absolute;
+    left: 210px;
+    top: 10px;
+    transform: translate(0%, 0%);
+    z-index: 98;
+}
+.box2 {
+    width: 40px;
+    height:40px;
+    object-fit: cover;
+    border: 2px solid #040404;
+    background-color: rgb(145, 145, 138);
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;  /* căn ngang */
+    align-items: center;      /* căn dọc */
+    position: absolute;
+    left: 20px;
+    top: 90px;
+    transform: translate(0%, 0%);
+}
+.affectionbar {
+    width: 150px;          /* Chiều rộng thanh */
+    height: 20px;          /* Chiều cao thanh */
+    background-color: #ccc; /* Màu nền khung */
+    border: 2px solid #333; /* Viền khung */
+    border-radius: 10px;    /* Bo tròn góc */
+    overflow: hidden;       /* Đảm bảo fill không tràn ra ngoài */    
+    position: absolute;
+    left: 100px;
+    top: 40px;
+    transform: translate(0%, 0%);
+}
+.affectionFill {
+    height: 100%;
+    background-color: #00b894;
+    width: 0%;
+    transition: width 0.5s;
+}
+.eeveegif {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 60%;
+    left: 38%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+}
+.container {
+    width: 80px;
+    height: 230px;
+    border: 2px solid #09f453;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.534); /* Màu nền trắng với độ trong suốt */
+    padding: 5px;
+    box-sizing: border-box;
+    flex-direction: column;
+    gap:4px;
+    position: absolute;
+    left: 425px;
+    top: 20px;
+    transform: translate(0%, 0%);
+}
+.buttons {  
+            display: flex;
+            border-radius: 10px;
+            flex-direction: column;
+            gap: 6px;
+        }
+.buttons button:hover { transform: scale(1.1); }
+.openBtn {
+        display: flex;
+        border-radius: 10px;
+}
+.taskList {
+    display: none; /* ẩn lúc đầu */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    background-color: rgba(255,255,255,0.95);
+    border: 2px solid #09f40d;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+.closeBtn {
+    display: flex;
+    border-radius: 10px;
+}
+.taskList ul {
+    padding-left: 20px;
+    margin-top: -10px;
+    margin-left: -180px;
+    gap: 10px;
+}
+
+.taskList li {
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.tasklistbox {
+    font-size: 16px;
+    position: fixed;
+    width: 100px;
+    height: 190px;
+    padding: 2%;
+    border-radius: 10px;
+    margin-top: -202px;
+    margin-left: 200px;
+    box-sizing: border-box;
+}
+.buttons-claim {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+.buttons-claim button:hover { transform: scale(1.1); color:#09f40d; }
+.khung {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    width: 500px;
+    height: 900px;
+    background-color: rgba(255, 255, 255, 0);
+    border: 2px solid #09f40d;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    overflow: none;
+}
